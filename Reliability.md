@@ -1,0 +1,1 @@
+ - done using relative standard deviation of travel times between two points
