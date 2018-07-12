@@ -1,0 +1,4 @@
+- each bus/train time point (at a station) needs to be associated with the scheduled time
+- "linearisation" of GPS data. Instead of passing the raw GPS points, the data should be passed as which stations/stops the vehicle is at / in between.
+  - Status at each time for each vehicle: at stop X, or between stop X and Y
+  - how to handle service disruptions/reroutings?
