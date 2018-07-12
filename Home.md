@@ -1,4 +1,20 @@
-Welcome to the tryn-metrics-reqs wiki!
+Welcome to the opentransit-metrics-reqs wiki!
+
+# Route-grouping
+Results should be grouped into
+- all lines
+- muni metro
+- muni rapid lines
+- individual lines
+- the set of lines that 
+
+# Time
+- all time
+- M-F
+- Sa, Su, holidays (and any combinations of the 3)
+
+# Studies
+- Focus on lines that MUNI is trying to improve their service on, to do before-after studies. See https://www.sfmta.com/projects/muni-forward (it's a route-based list).
 
 # External references (for ideas!)
 - https://www.sfmta.com/performance-metrics . The 2 relevant metrics which we should be able to reproduce are:
